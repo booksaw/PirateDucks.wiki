@@ -1,1 +1,1 @@
-![](https://mirrors.creativecommons.org/presskit/icons/cc.svg) ![](https://mirrors.creativecommons.org/presskit/icons/by.svg) Group 26 (Engineering 1 module at The University of York)
+![](https://mirrors.creativecommons.org/presskit/icons/cc.svg =50x50) ![](https://mirrors.creativecommons.org/presskit/icons/by.svg =50x50) Group 26 (Engineering 1 module at The University of York)
